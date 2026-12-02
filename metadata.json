@@ -1,0 +1,6 @@
+{
+  "name": "Smart PDF Studio",
+  "description": "Fast. Secure. Private. All in Your Browser. Edit, convert, compress, merge, split, and create PDFs with 80 browser-powered tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
